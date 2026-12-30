@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <version>1</version>
+    <version>4</version>
     <category title="System &amp; Essentials" />
     <item drawable="phone" />
     <item drawable="messages" />
@@ -19,9 +19,15 @@
     <item drawable="recorder" />
     <item drawable="compass" />
     <item drawable="torch" />
-    <category title="Google &amp; Cloud" />
+    <category title="Google, AI &amp; Cloud" />
     <item drawable="chrome" />
+    <item drawable="edge" />
+    <item drawable="google_search" />
+    <item drawable="gemini" />
+    <item drawable="chatgpt" />
     <item drawable="gmail" />
+    <item drawable="google_docs" />
+    <item drawable="google_news" />
     <item drawable="maps" />
     <item drawable="drive" />
     <item drawable="youtube" />
@@ -38,7 +44,7 @@
     <item drawable="discord" />
     <item drawable="linkedin" />
     <item drawable="snapchat" />
-    <category title="Media, Dev &amp; Daily" />
+    <category title="Media, Study &amp; Daily" />
     <item drawable="spotify" />
     <item drawable="netflix" />
     <item drawable="prime_video" />
@@ -47,6 +53,26 @@
     <item drawable="phonepe" />
     <item drawable="paytm" />
     <item drawable="uber" />
+    <item drawable="rapido" />
     <item drawable="swiggy" />
     <item drawable="zomato" />
+    <item drawable="ntes" />
+    <item drawable="railone" />
+    <item drawable="where_is_my_train" />
+    <item drawable="railradar" />
+    <item drawable="railvista" />
+    <item drawable="finshots" />
+    <item drawable="adda247" />
+    <item drawable="practicemock" />
+    <item drawable="freejobalert" />
+    <item drawable="english_dict" />
+    <item drawable="etbfsi" />
+    <item drawable="realme_link" />
+    <item drawable="jiohome" />
+    <item drawable="thoughts" />
+    <item drawable="quotes_app" />
+    <item drawable="good_air" />
+    <item drawable="skipii" />
+    <item drawable="nuvio" />
+    <item drawable="bitchord" />
 </resources>

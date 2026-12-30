@@ -2,12 +2,12 @@
 
 Translucent **Liquid Glass** icon pack for Android featuring automatic **Day & Night** theming, **universal masking for ALL Android apps**, and matching **Day/Night live wallpapers**.
 
-## Download (v3.0.0 — Clear Liquid Glass)
+## Download (v4.0.0 — ColorOS Edition, 70 Clear White Icons)
 
-- **[Download LiquidGlass-IconPack.apk (3.9 MB)](https://github.com/Bishal-077/LiquidGlass-IconPack/raw/refs/heads/main/releases/v3.0.0/LiquidGlass-IconPack.apk)** — Signed Android APK (Android 7.0+ / API 24–35)
-- **[Download LiquidGlass-Icons-DayNight.zip (4.1 MB)](https://github.com/Bishal-077/LiquidGlass-IconPack/raw/refs/heads/main/releases/v3.0.0/LiquidGlass-Icons-DayNight.zip)** — Full Day & Night PNGs, SVGs, masks, and wallpapers
+- **[Download LiquidGlass-IconPack.apk (6.0 MB)](https://github.com/Bishal-077/LiquidGlass-IconPack/raw/refs/heads/main/releases/v4.0.0/LiquidGlass-IconPack.apk)** — Signed Android APK (Android 7.0+ / API 24–35)
+- **[Download LiquidGlass-Icons-DayNight.zip (6.3 MB)](https://github.com/Bishal-077/LiquidGlass-IconPack/raw/refs/heads/main/releases/v4.0.0/LiquidGlass-Icons-DayNight.zip)** — Full 70 Day & Night PNGs, SVGs, masks, and wallpapers
 
-> Zero color, pure monochrome white-to-silver 3D sculpted glyphs, ultra-transparent crystal Day glass, deep smoked obsidian Night glass, razor-thin diagonal Fresnel rims, and universal masking for all unthemed apps.
+> Zero color, razor-thin Fresnel rims, **borderless fallback** (`scale="1.0"`, no dark border frame around unmapped Play Store apps on ColorOS), **26 new custom icons** from real ColorOS setups, and a built-in **Copy Missing App IDs** button inside the app.
 
 ## Features
 

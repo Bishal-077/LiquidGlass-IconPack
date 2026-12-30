@@ -3,6 +3,8 @@ package com.bishal.liquidglass.icons;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.app.WallpaperManager;
+import android.content.ClipData;
+import android.content.ClipboardManager;
 import android.content.ComponentName;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -64,14 +66,21 @@ public class MainActivity extends Activity {
     private static final String[] ICON_NAMES = {
         "phone", "messages", "contacts", "camera", "gallery", "photos", "clock",
         "calculator", "calendar", "settings", "files", "weather", "notes", "music",
-        "recorder", "compass", "torch", "chrome", "gmail", "maps", "drive",
+        "recorder", "compass", "torch", "chrome", "edge", "google_search", "gemini",
+        "chatgpt", "gmail", "google_docs", "google_news", "maps", "drive",
         "youtube", "yt_music", "play_store", "google_pay", "wallet", "whatsapp",
         "telegram", "instagram", "twitter_x", "reddit", "discord", "linkedin",
         "snapchat", "spotify", "netflix", "prime_video", "github", "amazon",
-        "phonepe", "paytm", "uber", "swiggy", "zomato"
+        "phonepe", "paytm", "uber", "rapido", "swiggy", "zomato", "ntes", "railone",
+        "where_is_my_train", "railradar", "railvista", "finshots", "adda247",
+        "practicemock", "freejobalert", "english_dict", "etbfsi", "realme_link",
+        "jiohome", "thoughts", "quotes_app", "good_air", "skipii", "nuvio", "bitchord"
     };
 
     private static final String[][] LAUNCHERS = {
+        {"ColorOS / System Launcher", "com.android.launcher", ""},
+        {"OPPO Launcher", "com.oppo.launcher", ""},
+        {"OnePlus / Oplus Launcher", "com.oplus.launcher", ""},
         {"Nova Launcher", "com.teslacoilsw.launcher", "com.teslacoilsw.launcher.NovaShortcutHandler"},
         {"Lawnchair", "app.lawnchair", ""},
         {"Lawnchair Play", "app.lawnchair.play", ""},
@@ -105,6 +114,7 @@ public class MainActivity extends Activity {
     private static class AppEntry {
         String label;
         String pkg;
+        String activity;
         Drawable rawIcon;
         String customDrawableName;
     }
@@ -232,7 +242,7 @@ public class MainActivity extends Activity {
         titleCol.addView(title);
 
         heroSubtitle = new TextView(this);
-        heroSubtitle.setText("44 Custom + All Apps Mask • Day & Night");
+        heroSubtitle.setText("70 Custom Clear Glass • ColorOS & Day/Night");
         heroSubtitle.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
         heroSubtitle.setTag("text_secondary");
         titleCol.addView(heroSubtitle);
@@ -380,7 +390,7 @@ public class MainActivity extends Activity {
     // ==================== TAB 1: CUSTOM LIQUID GLASS ICONS ====================
     private void renderIconsTab(boolean night) {
         EditText search = new EditText(this);
-        search.setHint("Search 44 custom Liquid Glass icons...");
+        search.setHint("Search 70 custom Liquid Glass icons...");
         search.setText(searchQuery);
         search.setSingleLine(true);
         search.setTextColor(night ? Color.WHITE : Color.parseColor("#0F172A"));
@@ -498,16 +508,27 @@ public class MainActivity extends Activity {
 
     // ==================== TAB 2: ALL INSTALLED APPS (UNIVERSAL GLASS MASK) ====================
     private void renderAllAppsTab(boolean night) {
+        LinearLayout infoBox = new LinearLayout(this);
+        infoBox.setOrientation(LinearLayout.VERTICAL);
+        infoBox.setPadding(dp(14), dp(10), dp(14), dp(10));
+        infoBox.setBackground(glassCard(night, 16, 0.2f));
         TextView info = new TextView(this);
-        info.setText("Every app installed on your phone gets transformed with Liquid Glass masking (glass_back + glass_mask + glass_upon).");
+        info.setText("Preview of your installed apps in pure white Liquid Glass. Tap below to copy exact IDs of any unmapped apps on ColorOS.");
         info.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
         info.setTextColor(night ? Color.parseColor("#E2E8F0") : Color.parseColor("#1E293B"));
-        info.setPadding(dp(14), dp(10), dp(14), dp(10));
-        info.setBackground(glassCard(night, 16, 0.2f));
+        infoBox.addView(info);
+
+        Button copyBtn = createGlassButton("Copy Missing App IDs", true, night);
+        copyBtn.setOnClickListener(v -> copyMissingAppsToClipboard());
+        LinearLayout.LayoutParams blp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        blp.topMargin = dp(8);
+        infoBox.addView(copyBtn, blp);
+
         LinearLayout.LayoutParams ilp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         ilp.bottomMargin = dp(10);
-        contentHost.addView(info, ilp);
+        contentHost.addView(infoBox, ilp);
 
         if (lastMaskedNight != night) {
             maskedCache.clear();
@@ -672,12 +693,37 @@ public class MainActivity extends Activity {
         pkgMap.put("com.ubercab", "uber");
         pkgMap.put("in.swiggy.android", "swiggy");
         pkgMap.put("com.application.zomato", "zomato");
+        pkgMap.put("com.apple.android.music", "music");
+        pkgMap.put("com.google.android.apps.docs.editors.docs", "google_docs");
+        pkgMap.put("com.microsoft.emmx", "edge");
+        pkgMap.put("com.google.android.googlequicksearchbox", "google_search");
+        pkgMap.put("com.google.android.apps.bard", "gemini");
+        pkgMap.put("com.openai.chatgpt", "chatgpt");
+        pkgMap.put("com.google.android.apps.magazines", "google_news");
+        pkgMap.put("com.finception.finshots.android", "finshots");
+        pkgMap.put("com.adda247.app", "adda247");
+        pkgMap.put("com.practicemock.practicemock", "practicemock");
+        pkgMap.put("com.freejobalert", "freejobalert");
+        pkgMap.put("com.etbfsi", "etbfsi");
+        pkgMap.put("com.realme.link", "realme_link");
+        pkgMap.put("com.jio.home", "jiohome");
+        pkgMap.put("cris.icms.ntes", "ntes");
+        pkgMap.put("org.cris.aikyam", "railone");
+        pkgMap.put("com.whereismytrain.android", "where_is_my_train");
+        pkgMap.put("com.rapido.passenger", "rapido");
+        pkgMap.put("in.railradar.trainrunning", "railradar");
+        pkgMap.put("com.goodairapp.app", "good_air");
+        pkgMap.put("com.nuvio.app", "nuvio");
+        pkgMap.put("com.bitchord.offlineplayer", "bitchord");
+        pkgMap.put("com.sekwiro.bitchord", "bitchord");
+        pkgMap.put("com.bitchord.mousiicsong", "bitchord");
 
         List<AppEntry> result = new ArrayList<>();
         for (ResolveInfo ri : list) {
             if (ri.activityInfo == null) continue;
             AppEntry e = new AppEntry();
             e.pkg = ri.activityInfo.packageName;
+            e.activity = ri.activityInfo.name;
             if (e.pkg.equals(getPackageName())) continue;
             e.label = String.valueOf(ri.loadLabel(pm));
             e.rawIcon = ri.loadIcon(pm);
@@ -686,6 +732,26 @@ public class MainActivity extends Activity {
         }
         Collections.sort(result, Comparator.comparing(a -> a.label.toLowerCase(Locale.ROOT)));
         return result;
+    }
+
+    private void copyMissingAppsToClipboard() {
+        if (cachedPhoneApps == null) {
+            Toast.makeText(this, "Still scanning apps...", Toast.LENGTH_SHORT).show();
+            return;
+        }
+        StringBuilder sb = new StringBuilder();
+        int missing = 0;
+        for (AppEntry e : cachedPhoneApps) {
+            if (e.customDrawableName == null) {
+                sb.append(e.label).append(" | ").append(e.pkg).append("/").append(e.activity).append("\n");
+                missing++;
+            }
+        }
+        ClipboardManager cm = (ClipboardManager) getSystemService(CLIPBOARD_SERVICE);
+        if (cm != null) {
+            cm.setPrimaryClip(ClipData.newPlainText("Missing Liquid Glass Apps", sb.toString()));
+        }
+        Toast.makeText(this, "Copied " + missing + " unmapped app IDs to clipboard!", Toast.LENGTH_LONG).show();
     }
 
     // ==================== TAB 3: DAY/NIGHT WALLPAPERS & LIVE AUTO-SWITCH ====================

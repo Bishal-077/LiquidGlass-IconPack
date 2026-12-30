@@ -160,6 +160,56 @@ MAPPINGS = [
     ("in.swiggy.android/in.swiggy.android.activities.HomeActivity", "swiggy"),
     ("com.application.zomato/com.application.zomato.activities.HomeActivity", "zomato"),
     ("com.application.zomato/com.application.zomato.ordering.home.HomeActivity", "zomato"),
+    # === v4.0.0: User's ColorOS apps + Apple Music ===
+    ("com.apple.android.music/com.apple.android.music.common.SplashActivity", "music"),
+    ("com.apple.android.music/com.apple.android.music.playback.MainActivity", "music"),
+    ("com.apple.android.music/com.apple.android.music.home.MainActivity", "music"),
+    ("com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity", "google_docs"),
+    ("com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.docs.DocumentListActivity", "google_docs"),
+    ("com.microsoft.emmx/com.microsoft.ruby.Main", "edge"),
+    ("com.microsoft.emmx/com.microsoft.emmx.MainActivity", "edge"),
+    ("com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity", "google_search"),
+    ("com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.GoogleAppImplicitMainUrlHandlerGateway", "google_search"),
+    ("com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity", "gemini"),
+    ("com.google.android.apps.bard/com.google.android.apps.bard.MainActivity", "gemini"),
+    ("com.openai.chatgpt/com.openai.chatgpt.MainActivity", "chatgpt"),
+    ("com.google.android.apps.magazines/com.google.apps.dots.android.app.activity.CurrentsStartActivity", "google_news"),
+    ("com.google.android.apps.magazines/com.google.android.apps.magazines.HomeActivity", "google_news"),
+    ("com.finception.finshots.android/com.finception.finshots.android.MainActivity", "finshots"),
+    ("com.finception.finshots.android/com.finception.finshots.android.SplashActivity", "finshots"),
+    ("com.adda247.app/com.adda247.app.MainActivity", "adda247"),
+    ("com.adda247.app/com.adda247.app.SplashActivity", "adda247"),
+    ("com.adda247.app/com.adda247.app.activity.SplashActivity", "adda247"),
+    ("com.practicemock.practicemock/com.practicemock.practicemock.MainActivity", "practicemock"),
+    ("com.practicemock.practicemock/com.practicemock.practicemock.SplashActivity", "practicemock"),
+    ("com.freejobalert/com.freejobalert.MainActivity", "freejobalert"),
+    ("com.freejobalert/com.freejobalert.SplashActivity", "freejobalert"),
+    ("com.etbfsi/com.etbfsi.MainActivity", "etbfsi"),
+    ("com.etbfsi/com.etbfsi.SplashActivity", "etbfsi"),
+    ("com.realme.link/com.realme.link.MainActivity", "realme_link"),
+    ("com.realme.link/com.realme.link.home.MainActivity", "realme_link"),
+    ("com.realme.link/com.realme.link.splash.SplashActivity", "realme_link"),
+    ("com.jio.home/com.jio.home.MainActivity", "jiohome"),
+    ("com.jio.home/com.jio.home.SplashActivity", "jiohome"),
+    ("com.jio.home/com.jio.home.ui.splash.SplashActivity", "jiohome"),
+    ("cris.icms.ntes/cris.icms.ntes.MainActivity", "ntes"),
+    ("cris.icms.ntes/cris.icms.ntes.SplashActivity", "ntes"),
+    ("org.cris.aikyam/org.cris.aikyam.MainActivity", "railone"),
+    ("org.cris.aikyam/org.cris.aikyam.SplashActivity", "railone"),
+    ("com.whereismytrain.android/com.whereismytrain.view.activities.HomeActivity", "where_is_my_train"),
+    ("com.whereismytrain.android/com.whereismytrain.android.MainActivity", "where_is_my_train"),
+    ("com.rapido.passenger/com.rapido.passenger.DefaultAlias", "rapido"),
+    ("com.rapido.passenger/com.rapido.passenger.MainActivity", "rapido"),
+    ("com.rapido.passenger/com.rapido.passenger.splash.SplashActivity", "rapido"),
+    ("in.railradar.trainrunning/in.railradar.trainrunning.MainActivity", "railradar"),
+    ("com.goodairapp.app/com.goodairapp.app.MainActivity", "good_air"),
+    ("com.nuvio.app/com.nuvio.app.MainActivity", "nuvio"),
+    ("com.bitchord.offlineplayer/com.bitchord.offlineplayer.MainActivity", "bitchord"),
+    ("com.sekwiro.bitchord/com.sekwiro.bitchord.MainActivity", "bitchord"),
+    ("com.bitchord.mousiicsong/com.bitchord.mousiicsong.MainActivity", "bitchord"),
+    ("com.wordwebsoftware.android.wordweb/com.wordwebsoftware.android.wordweb.MainActivity", "english_dict"),
+    ("livio.pack.lang.en_US/livio.pack.lang.en_US.Dictionary", "english_dict"),
+    ("com.merriamwebster/com.merriamwebster.MainActivity", "english_dict"),
 ]
 
 CATEGORIES = {
@@ -168,33 +218,34 @@ CATEGORIES = {
         "calculator", "calendar", "settings", "files", "weather", "notes", "music",
         "recorder", "compass", "torch"
     ],
-    "Google & Cloud": [
-        "chrome", "gmail", "maps", "drive", "youtube", "yt_music", "play_store",
+    "Google, AI & Cloud": [
+        "chrome", "edge", "google_search", "gemini", "chatgpt", "gmail", "google_docs",
+        "google_news", "maps", "drive", "youtube", "yt_music", "play_store",
         "google_pay", "wallet"
     ],
     "Social & Chat": [
         "whatsapp", "telegram", "instagram", "twitter_x", "reddit", "discord",
         "linkedin", "snapchat"
     ],
-    "Media, Dev & Daily": [
+    "Media, Study & Daily": [
         "spotify", "netflix", "prime_video", "github", "amazon", "phonepe",
-        "paytm", "uber", "swiggy", "zomato"
+        "paytm", "uber", "rapido", "swiggy", "zomato", "ntes", "railone",
+        "where_is_my_train", "railradar", "railvista", "finshots", "adda247",
+        "practicemock", "freejobalert", "english_dict", "etbfsi", "realme_link",
+        "jiohome", "thoughts", "quotes_app", "good_air", "skipii", "nuvio", "bitchord"
     ],
 }
 
 ALL_ICONS = [name for items in CATEGORIES.values() for name in items]
 
-# 1. appfilter.xml
+# 1. appfilter.xml — NO iconback/iconmask/iconupon border box around unthemed apps (ColorOS-clean!)
 af_lines = [
     '<?xml version="1.0" encoding="utf-8"?>',
     '<resources>',
-    '    <!-- Universal Liquid Glass Masking: transforms ALL unthemed Android apps! -->',
-    '    <iconback img1="glass_back" />',
-    '    <iconmask img1="glass_mask" />',
-    '    <iconupon img1="glass_upon" />',
-    '    <scale factor="0.72" />',
+    '    <!-- Clean borderless fallback for ColorOS & all Android launchers -->',
+    '    <scale factor="1.0" />',
     '',
-    '    <!-- Custom Liquid Glass App Mappings -->',
+    '    <!-- Custom Clear Liquid Glass App Mappings -->',
 ]
 for comp, drw in MAPPINGS:
     af_lines.append(f'    <item component="ComponentInfo{{{comp}}}" drawable="{drw}" />')
@@ -204,7 +255,7 @@ af_xml = "\n".join(af_lines) + "\n"
 (ASSETS_DIR / "appfilter.xml").write_text(af_xml, encoding="utf-8")
 
 # 2. drawable.xml
-dr_lines = ['<?xml version="1.0" encoding="utf-8"?>', '<resources>', '    <version>1</version>']
+dr_lines = ['<?xml version="1.0" encoding="utf-8"?>', '<resources>', '    <version>4</version>']
 for cat, items in CATEGORIES.items():
     cat_xml = cat.replace("&", "&amp;")
     dr_lines.append(f'    <category title="{cat_xml}" />')
@@ -233,12 +284,12 @@ ip_lines += [
 (VALUES_DIR / "icon_pack.xml").write_text("\n".join(ip_lines) + "\n", encoding="utf-8")
 
 # 4. theme_resources.xml (broad launcher compat)
-tr_lines = ['<?xml version="1.0" encoding="utf-8"?>', '<Theme version="1">',
+tr_lines = ['<?xml version="1.0" encoding="utf-8"?>', '<Theme version="4">',
             '    <Label value="Liquid Glass" />',
             '    <Wallpaper image="wall_aurora_night" />',
             '    <LockScreenWallpaper image="wall_aurora_day" />',
             '    <ThemePreview image="wall_aurora_night" />',
-            '    <Scale factor="0.72" />']
+            '    <Scale factor="1.0" />']
 for comp, drw in MAPPINGS:
     tr_lines.append(f'    <AppIcon name="{comp}" image="{drw}" />')
 tr_lines.append('</Theme>')

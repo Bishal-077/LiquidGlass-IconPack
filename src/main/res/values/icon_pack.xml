@@ -19,7 +19,13 @@
         <item>compass</item>
         <item>torch</item>
         <item>chrome</item>
+        <item>edge</item>
+        <item>google_search</item>
+        <item>gemini</item>
+        <item>chatgpt</item>
         <item>gmail</item>
+        <item>google_docs</item>
+        <item>google_news</item>
         <item>maps</item>
         <item>drive</item>
         <item>youtube</item>
@@ -43,8 +49,28 @@
         <item>phonepe</item>
         <item>paytm</item>
         <item>uber</item>
+        <item>rapido</item>
         <item>swiggy</item>
         <item>zomato</item>
+        <item>ntes</item>
+        <item>railone</item>
+        <item>where_is_my_train</item>
+        <item>railradar</item>
+        <item>railvista</item>
+        <item>finshots</item>
+        <item>adda247</item>
+        <item>practicemock</item>
+        <item>freejobalert</item>
+        <item>english_dict</item>
+        <item>etbfsi</item>
+        <item>realme_link</item>
+        <item>jiohome</item>
+        <item>thoughts</item>
+        <item>quotes_app</item>
+        <item>good_air</item>
+        <item>skipii</item>
+        <item>nuvio</item>
+        <item>bitchord</item>
     </string-array>
     <string-array name="wallpapers" translatable="false">
         <item>wall_aurora_day</item>

@@ -25,8 +25,8 @@ echo "2/6 Linking resources and generating R.java..."
   --java "$BUILD/gen" \
   --min-sdk-version 24 \
   --target-sdk-version 35 \
-  --version-code 3 \
-  --version-name "3.0.0" \
+  --version-code 4 \
+  --version-name "4.0.0" \
   -o "$BUILD/unaligned.apk" \
   "$BUILD/compiled_res.zip"
 

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Theme version="1">
+<Theme version="4">
     <Label value="Liquid Glass" />
     <Wallpaper image="wall_aurora_night" />
     <LockScreenWallpaper image="wall_aurora_day" />
     <ThemePreview image="wall_aurora_night" />
-    <Scale factor="0.72" />
+    <Scale factor="1.0" />
     <AppIcon name="com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity" image="phone" />
     <AppIcon name="com.google.android.dialer/com.android.dialer.main.impl.MainActivity" image="phone" />
     <AppIcon name="com.android.dialer/com.android.dialer.DialtactsActivity" image="phone" />
@@ -138,4 +138,53 @@
     <AppIcon name="in.swiggy.android/in.swiggy.android.activities.HomeActivity" image="swiggy" />
     <AppIcon name="com.application.zomato/com.application.zomato.activities.HomeActivity" image="zomato" />
     <AppIcon name="com.application.zomato/com.application.zomato.ordering.home.HomeActivity" image="zomato" />
+    <AppIcon name="com.apple.android.music/com.apple.android.music.common.SplashActivity" image="music" />
+    <AppIcon name="com.apple.android.music/com.apple.android.music.playback.MainActivity" image="music" />
+    <AppIcon name="com.apple.android.music/com.apple.android.music.home.MainActivity" image="music" />
+    <AppIcon name="com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity" image="google_docs" />
+    <AppIcon name="com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.docs.DocumentListActivity" image="google_docs" />
+    <AppIcon name="com.microsoft.emmx/com.microsoft.ruby.Main" image="edge" />
+    <AppIcon name="com.microsoft.emmx/com.microsoft.emmx.MainActivity" image="edge" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity" image="google_search" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.GoogleAppImplicitMainUrlHandlerGateway" image="google_search" />
+    <AppIcon name="com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity" image="gemini" />
+    <AppIcon name="com.google.android.apps.bard/com.google.android.apps.bard.MainActivity" image="gemini" />
+    <AppIcon name="com.openai.chatgpt/com.openai.chatgpt.MainActivity" image="chatgpt" />
+    <AppIcon name="com.google.android.apps.magazines/com.google.apps.dots.android.app.activity.CurrentsStartActivity" image="google_news" />
+    <AppIcon name="com.google.android.apps.magazines/com.google.android.apps.magazines.HomeActivity" image="google_news" />
+    <AppIcon name="com.finception.finshots.android/com.finception.finshots.android.MainActivity" image="finshots" />
+    <AppIcon name="com.finception.finshots.android/com.finception.finshots.android.SplashActivity" image="finshots" />
+    <AppIcon name="com.adda247.app/com.adda247.app.MainActivity" image="adda247" />
+    <AppIcon name="com.adda247.app/com.adda247.app.SplashActivity" image="adda247" />
+    <AppIcon name="com.adda247.app/com.adda247.app.activity.SplashActivity" image="adda247" />
+    <AppIcon name="com.practicemock.practicemock/com.practicemock.practicemock.MainActivity" image="practicemock" />
+    <AppIcon name="com.practicemock.practicemock/com.practicemock.practicemock.SplashActivity" image="practicemock" />
+    <AppIcon name="com.freejobalert/com.freejobalert.MainActivity" image="freejobalert" />
+    <AppIcon name="com.freejobalert/com.freejobalert.SplashActivity" image="freejobalert" />
+    <AppIcon name="com.etbfsi/com.etbfsi.MainActivity" image="etbfsi" />
+    <AppIcon name="com.etbfsi/com.etbfsi.SplashActivity" image="etbfsi" />
+    <AppIcon name="com.realme.link/com.realme.link.MainActivity" image="realme_link" />
+    <AppIcon name="com.realme.link/com.realme.link.home.MainActivity" image="realme_link" />
+    <AppIcon name="com.realme.link/com.realme.link.splash.SplashActivity" image="realme_link" />
+    <AppIcon name="com.jio.home/com.jio.home.MainActivity" image="jiohome" />
+    <AppIcon name="com.jio.home/com.jio.home.SplashActivity" image="jiohome" />
+    <AppIcon name="com.jio.home/com.jio.home.ui.splash.SplashActivity" image="jiohome" />
+    <AppIcon name="cris.icms.ntes/cris.icms.ntes.MainActivity" image="ntes" />
+    <AppIcon name="cris.icms.ntes/cris.icms.ntes.SplashActivity" image="ntes" />
+    <AppIcon name="org.cris.aikyam/org.cris.aikyam.MainActivity" image="railone" />
+    <AppIcon name="org.cris.aikyam/org.cris.aikyam.SplashActivity" image="railone" />
+    <AppIcon name="com.whereismytrain.android/com.whereismytrain.view.activities.HomeActivity" image="where_is_my_train" />
+    <AppIcon name="com.whereismytrain.android/com.whereismytrain.android.MainActivity" image="where_is_my_train" />
+    <AppIcon name="com.rapido.passenger/com.rapido.passenger.DefaultAlias" image="rapido" />
+    <AppIcon name="com.rapido.passenger/com.rapido.passenger.MainActivity" image="rapido" />
+    <AppIcon name="com.rapido.passenger/com.rapido.passenger.splash.SplashActivity" image="rapido" />
+    <AppIcon name="in.railradar.trainrunning/in.railradar.trainrunning.MainActivity" image="railradar" />
+    <AppIcon name="com.goodairapp.app/com.goodairapp.app.MainActivity" image="good_air" />
+    <AppIcon name="com.nuvio.app/com.nuvio.app.MainActivity" image="nuvio" />
+    <AppIcon name="com.bitchord.offlineplayer/com.bitchord.offlineplayer.MainActivity" image="bitchord" />
+    <AppIcon name="com.sekwiro.bitchord/com.sekwiro.bitchord.MainActivity" image="bitchord" />
+    <AppIcon name="com.bitchord.mousiicsong/com.bitchord.mousiicsong.MainActivity" image="bitchord" />
+    <AppIcon name="com.wordwebsoftware.android.wordweb/com.wordwebsoftware.android.wordweb.MainActivity" image="english_dict" />
+    <AppIcon name="livio.pack.lang.en_US/livio.pack.lang.en_US.Dictionary" image="english_dict" />
+    <AppIcon name="com.merriamwebster/com.merriamwebster.MainActivity" image="english_dict" />
 </Theme>
