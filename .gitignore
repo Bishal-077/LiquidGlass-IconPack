@@ -6,3 +6,4 @@ build/
 export/
 __pycache__/
 *.pyc
+*.idsig

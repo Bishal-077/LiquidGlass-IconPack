@@ -4,8 +4,8 @@ Translucent **Liquid Glass** icon pack for Android featuring automatic **Day & N
 
 ## Download (v1.0.0)
 
-- **[Download LiquidGlass-IconPack.apk (6.9 MB)](https://github.com/Bishal-077/LiquidGlass-IconPack/releases/download/v1.0.0/LiquidGlass-IconPack.apk)** — Installable Android APK (Android 7.0+ / API 24–35)
-- **[Download LiquidGlass-Icons-DayNight.zip (7.6 MB)](https://github.com/Bishal-077/LiquidGlass-IconPack/releases/download/v1.0.0/LiquidGlass-Icons-DayNight.zip)** — Full Day & Night PNGs, SVGs, masks, and wallpapers
+- **[Download LiquidGlass-IconPack.apk (6.9 MB)](https://github.com/Bishal-077/LiquidGlass-IconPack/raw/refs/heads/main/releases/v1.0.0/LiquidGlass-IconPack.apk)** — Installable Android APK (Android 7.0+ / API 24–35)
+- **[Download LiquidGlass-Icons-DayNight.zip (7.6 MB)](https://github.com/Bishal-077/LiquidGlass-IconPack/raw/refs/heads/main/releases/v1.0.0/LiquidGlass-Icons-DayNight.zip)** — Full Day & Night PNGs, SVGs, masks, and wallpapers
 
 ## Features
 
