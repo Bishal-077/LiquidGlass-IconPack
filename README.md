@@ -2,10 +2,12 @@
 
 Translucent **Liquid Glass** icon pack for Android featuring automatic **Day & Night** theming, **universal masking for ALL Android apps**, and matching **Day/Night live wallpapers**.
 
-## Download (v1.0.0)
+## Download (v3.0.0 — Clear Liquid Glass)
 
-- **[Download LiquidGlass-IconPack.apk (6.9 MB)](https://github.com/Bishal-077/LiquidGlass-IconPack/raw/refs/heads/main/releases/v1.0.0/LiquidGlass-IconPack.apk)** — Installable Android APK (Android 7.0+ / API 24–35)
-- **[Download LiquidGlass-Icons-DayNight.zip (7.6 MB)](https://github.com/Bishal-077/LiquidGlass-IconPack/raw/refs/heads/main/releases/v1.0.0/LiquidGlass-Icons-DayNight.zip)** — Full Day & Night PNGs, SVGs, masks, and wallpapers
+- **[Download LiquidGlass-IconPack.apk (3.9 MB)](https://github.com/Bishal-077/LiquidGlass-IconPack/raw/refs/heads/main/releases/v3.0.0/LiquidGlass-IconPack.apk)** — Signed Android APK (Android 7.0+ / API 24–35)
+- **[Download LiquidGlass-Icons-DayNight.zip (4.1 MB)](https://github.com/Bishal-077/LiquidGlass-IconPack/raw/refs/heads/main/releases/v3.0.0/LiquidGlass-Icons-DayNight.zip)** — Full Day & Night PNGs, SVGs, masks, and wallpapers
+
+> Zero color, pure monochrome white-to-silver 3D sculpted glyphs, ultra-transparent crystal Day glass, deep smoked obsidian Night glass, razor-thin diagonal Fresnel rims, and universal masking for all unthemed apps.
 
 ## Features
 

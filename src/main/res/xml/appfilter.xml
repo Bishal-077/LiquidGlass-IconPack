@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Universal Liquid Glass Masking: transforms ALL unthemed Android apps! -->
+    <!-- Universal Clear Liquid Glass Masking: transforms ALL unthemed Android apps! -->
     <iconback img1="glass_back" />
     <iconmask img1="glass_mask" />
     <iconupon img1="glass_upon" />

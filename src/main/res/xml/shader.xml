@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shader>
+    <exec name="grayscale" />
+    <exec name="brightness" value="1.15" />
+    <exec name="contrast" value="1.25" />
+</shader>

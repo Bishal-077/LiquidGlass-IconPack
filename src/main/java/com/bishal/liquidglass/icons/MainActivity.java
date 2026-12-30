@@ -13,6 +13,8 @@ import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 import android.graphics.Canvas;
 import android.graphics.Color;
+import android.graphics.ColorMatrix;
+import android.graphics.ColorMatrixColorFilter;
 import android.graphics.Paint;
 import android.graphics.PorterDuff;
 import android.graphics.PorterDuffXfermode;
@@ -586,20 +588,38 @@ public class MainActivity extends Activity {
         Paint p = new Paint(Paint.ANTI_ALIAS_FLAG | Paint.FILTER_BITMAP_FLAG);
         RectF full = new RectF(0, 0, size, size);
 
-        // 1. Liquid glass translucent base plate
+        // 1. Ultra-transparent colorless Liquid Glass plate
         canvas.drawBitmap(back, null, full, p);
 
-        // 2. Render scaled app icon into isolated layer and DST_OUT clip with squircle mask
-        int saved = canvas.saveLayer(full, null);
+        // 2. Render scaled app icon into isolated layer, strip ALL color to pure luminous white
+        Bitmap iconLayer = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888);
+        Canvas ic = new Canvas(iconLayer);
         int pad = Math.round(size * 0.14f);
         appIcon.setBounds(pad, pad, size - pad, size - pad);
-        appIcon.draw(canvas);
+        appIcon.draw(ic);
+
+        ColorMatrix mono = new ColorMatrix();
+        mono.setSaturation(0f);
+        // Lift luminance strongly so every unthemed app glyph reads as crisp pure white glass
+        ColorMatrix lift = new ColorMatrix(new float[]{
+                0.65f, 0, 0, 0, 95f,
+                0, 0.65f, 0, 0, 95f,
+                0, 0, 0.65f, 0, 95f,
+                0, 0, 0, 0.96f, 0
+        });
+        mono.postConcat(lift);
+
+        int saved = canvas.saveLayer(full, null);
+        Paint monoPaint = new Paint(Paint.ANTI_ALIAS_FLAG | Paint.FILTER_BITMAP_FLAG);
+        monoPaint.setColorFilter(new ColorMatrixColorFilter(mono));
+        canvas.drawBitmap(iconLayer, 0, 0, monoPaint);
         p.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.DST_OUT));
         canvas.drawBitmap(mask, null, full, p);
         p.setXfermode(null);
         canvas.restoreToCount(saved);
+        iconLayer.recycle();
 
-        // 3. Liquid glass specular rim & caustic reflection overlay
+        // 3. Pure white Fresnel rim & liquid specular overlay
         canvas.drawBitmap(upon, null, full, p);
         return out;
     }
