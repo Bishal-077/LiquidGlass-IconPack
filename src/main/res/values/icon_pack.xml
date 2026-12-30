@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="icon_pack" translatable="false">
+        <item>phone</item>
+        <item>messages</item>
+        <item>contacts</item>
+        <item>camera</item>
+        <item>gallery</item>
+        <item>photos</item>
+        <item>clock</item>
+        <item>calculator</item>
+        <item>calendar</item>
+        <item>settings</item>
+        <item>files</item>
+        <item>weather</item>
+        <item>notes</item>
+        <item>music</item>
+        <item>recorder</item>
+        <item>compass</item>
+        <item>torch</item>
+        <item>chrome</item>
+        <item>gmail</item>
+        <item>maps</item>
+        <item>drive</item>
+        <item>youtube</item>
+        <item>yt_music</item>
+        <item>play_store</item>
+        <item>google_pay</item>
+        <item>wallet</item>
+        <item>whatsapp</item>
+        <item>telegram</item>
+        <item>instagram</item>
+        <item>twitter_x</item>
+        <item>reddit</item>
+        <item>discord</item>
+        <item>linkedin</item>
+        <item>snapchat</item>
+        <item>spotify</item>
+        <item>netflix</item>
+        <item>prime_video</item>
+        <item>github</item>
+        <item>amazon</item>
+        <item>phonepe</item>
+        <item>paytm</item>
+        <item>uber</item>
+        <item>swiggy</item>
+        <item>zomato</item>
+    </string-array>
+    <string-array name="wallpapers" translatable="false">
+        <item>wall_aurora_day</item>
+        <item>wall_aurora_night</item>
+        <item>wall_ocean_day</item>
+        <item>wall_ocean_night</item>
+    </string-array>
+</resources>

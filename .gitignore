@@ -1,0 +1,8 @@
+build/
+*.jks
+*.keystore
+*.apk
+*.zip
+export/
+__pycache__/
+*.pyc

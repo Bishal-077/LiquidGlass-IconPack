@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#060A16</color>
+    <color name="bg_glass">#88151E34</color>
+    <color name="bg_glass_strong">#B81A2440</color>
+    <color name="glass_stroke">#44BAE6FD</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="accent">#38BDF8</color>
+    <color name="accent_soft">#3038BDF8</color>
+    <color name="status_bar">#060A16</color>
+</resources>

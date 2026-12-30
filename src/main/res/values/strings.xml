@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liquid Glass</string>
+    <string name="live_wallpaper_name">Liquid Glass Auto Day/Night</string>
+    <string name="live_wallpaper_desc">Translucent Liquid Glass wallpaper that automatically switches between crystal Day and obsidian Night themes with subtle parallax sheen.</string>
+    <string name="theme_title">Liquid Glass</string>
+    <string name="theme_author">Bishal</string>
+    <string name="theme_description">Translucent liquid glass icon pack with automatic Day/Night theming, universal masking for ALL Android apps, and matching Day/Night live wallpapers.</string>
+    <string name="theme_feature">icon_pack</string>
+    <string name="developer_name">Bishal</string>
+</resources>

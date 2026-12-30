@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <version>1</version>
+    <category title="System &amp; Essentials" />
+    <item drawable="phone" />
+    <item drawable="messages" />
+    <item drawable="contacts" />
+    <item drawable="camera" />
+    <item drawable="gallery" />
+    <item drawable="photos" />
+    <item drawable="clock" />
+    <item drawable="calculator" />
+    <item drawable="calendar" />
+    <item drawable="settings" />
+    <item drawable="files" />
+    <item drawable="weather" />
+    <item drawable="notes" />
+    <item drawable="music" />
+    <item drawable="recorder" />
+    <item drawable="compass" />
+    <item drawable="torch" />
+    <category title="Google &amp; Cloud" />
+    <item drawable="chrome" />
+    <item drawable="gmail" />
+    <item drawable="maps" />
+    <item drawable="drive" />
+    <item drawable="youtube" />
+    <item drawable="yt_music" />
+    <item drawable="play_store" />
+    <item drawable="google_pay" />
+    <item drawable="wallet" />
+    <category title="Social &amp; Chat" />
+    <item drawable="whatsapp" />
+    <item drawable="telegram" />
+    <item drawable="instagram" />
+    <item drawable="twitter_x" />
+    <item drawable="reddit" />
+    <item drawable="discord" />
+    <item drawable="linkedin" />
+    <item drawable="snapchat" />
+    <category title="Media, Dev &amp; Daily" />
+    <item drawable="spotify" />
+    <item drawable="netflix" />
+    <item drawable="prime_video" />
+    <item drawable="github" />
+    <item drawable="amazon" />
+    <item drawable="phonepe" />
+    <item drawable="paytm" />
+    <item drawable="uber" />
+    <item drawable="swiggy" />
+    <item drawable="zomato" />
+</resources>

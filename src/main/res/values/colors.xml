@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#EEF4FF</color>
+    <color name="bg_glass">#B8FFFFFF</color>
+    <color name="bg_glass_strong">#DCFFFFFF</color>
+    <color name="glass_stroke">#CCFFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="accent">#0284C7</color>
+    <color name="accent_soft">#220284C7</color>
+    <color name="status_bar">#E4EEFF</color>
+    <color name="ic_launcher_bg">#38BDF8</color>
+</resources>
